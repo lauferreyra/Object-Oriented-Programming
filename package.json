@@ -1,0 +1,14 @@
+{
+  "name": "oop-practical-activities",
+  "version": "1.0.0",
+"type": "commonjs",
+  "scripts": {
+    "activity1": "ts-node-esm src/activity1/index.ts",
+    "activity2": "ts-node-esm src/activity2/index.ts",
+    "activity3": "ts-node-esm src/activity3/index.ts"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.0"
+  }
+}
